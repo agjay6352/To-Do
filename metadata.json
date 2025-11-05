@@ -1,0 +1,5 @@
+{
+  "name": "FocusFlow",
+  "description": "An intelligent Pomodoro timer and To-Do list to maximize productivity. Features light/dark themes, project management, recurring tasks, soundscapes, AI-powered subtask breakdown, gamification, and in-depth reports with a productivity heatmap. All data syncs with your account.",
+  "requestFramePermissions": []
+}
